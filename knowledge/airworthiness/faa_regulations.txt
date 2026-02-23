@@ -1,0 +1,101 @@
+# FAA Airworthiness Regulations Summary
+
+## 14 CFR Part 39 - Airworthiness Directives
+
+### Purpose
+Airworthiness Directives (ADs) are legally enforceable rules issued by the FAA to correct an unsafe condition in a product.
+
+### Key Requirements
+1. All ADs are mandatory and must be complied with unless specific exemption is obtained
+2. Compliance must be documented and records maintained
+3. AD status must be checked before each flight (for applicable ADs)
+4. Repetitive ADs require ongoing compliance at specified intervals
+
+### Common AD Categories
+- Emergency ADs: Effective immediately upon issuance
+- Standard ADs: Effective within a specified timeframe
+- Repetitive ADs: Require action at specified intervals
+
+---
+
+## 14 CFR Part 43 - Maintenance, Preventive Maintenance, Rebuilding, and Alteration
+
+### Section 43.3 - Persons Authorized to Perform Maintenance
+- Certificated mechanics with A&P ratings
+- Holders of inspection authorization (IA)
+- Repair stations certificated under Part 145
+- Pilots for certain preventive maintenance
+
+### Section 43.9 - Content of Maintenance Records
+Each person who maintains, performs preventive maintenance, rebuilds, or alters an aircraft shall make an entry in the maintenance record:
+1. Description of work performed
+2. Date of completion
+3. Name of person performing the work
+4. Signature and certificate number/type
+
+### Section 43.13 - Performance Rules
+All maintenance must be performed using methods, techniques, and practices prescribed in:
+- Current manufacturer's maintenance manuals
+- Instructions for Continued Airworthiness
+- AC 43.13-1B and AC 43.13-2B (methods, techniques, and practices)
+
+---
+
+## 14 CFR Part 91 Subpart E - Maintenance, Preventive Maintenance, and Alterations
+
+### Section 91.403 - General
+- Owner/operator responsible for maintaining aircraft in airworthy condition
+- Aircraft must comply with all applicable ADs
+- Pilot in command responsible for determining airworthiness before flight
+
+### Section 91.409 - Inspections
+Aircraft must have:
+- Annual inspection (within preceding 12 calendar months)
+- 100-hour inspection (if used for hire)
+- Progressive inspection program (as alternative to annual)
+
+### Section 91.417 - Maintenance Records
+Required records include:
+1. Total time in service (airframe, engine, propeller)
+2. Current status of life-limited parts
+3. Time since last overhaul of items requiring overhaul
+4. Current inspection status (annual, 100-hour)
+5. Current status of applicable ADs
+6. Major alteration history
+
+---
+
+## Common Violations
+
+1. **Missing AD Compliance Documentation**
+   - AD performed but not properly documented
+   - Missing method of compliance
+
+2. **Inadequate Maintenance Records**
+   - Missing mechanic signature or certificate number
+   - Incomplete description of work performed
+
+3. **Unauthorized Maintenance**
+   - Work performed by unqualified personnel
+   - Work beyond scope of certificate
+
+4. **Overdue Inspections**
+   - Aircraft operated beyond annual inspection due date
+   - 100-hour inspection exceeded
+
+5. **Missing Part Documentation**
+   - Life-limited parts without time records
+   - Components without 8130-3 forms
+
+---
+
+## Checklist for AD Compliance
+
+- [ ] Verify AD applicability to specific aircraft/component
+- [ ] Check compliance deadline (calendar time, flight hours, cycles)
+- [ ] Confirm terminating action if available
+- [ ] Document method of compliance
+- [ ] Record date of compliance
+- [ ] Update AD compliance list
+- [ ] Verify parts used meet AD requirements
+- [ ] Get IA signoff if required

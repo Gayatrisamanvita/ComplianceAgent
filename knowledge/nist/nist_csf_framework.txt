@@ -1,0 +1,120 @@
+# NIST Cybersecurity Framework Summary
+
+## Core Functions
+
+### IDENTIFY (ID)
+Understanding the business context, resources, and cybersecurity risks.
+
+#### ID.AM - Asset Management
+- ID.AM-1: Physical devices and systems inventoried
+- ID.AM-2: Software platforms and applications inventoried
+- ID.AM-3: Organizational data flows mapped
+- ID.AM-4: External information systems catalogued
+- ID.AM-5: Resources prioritized based on criticality
+- ID.AM-6: Cybersecurity roles established
+
+#### ID.BE - Business Environment
+- ID.BE-1: Organization's role in supply chain identified
+- ID.BE-2: Organization's place in critical infrastructure
+- ID.BE-3: Priorities for mission and activities established
+- ID.BE-4: Dependencies and resilience requirements identified
+
+#### ID.GV - Governance
+- ID.GV-1: Organizational cybersecurity policy established
+- ID.GV-2: Cybersecurity roles coordinated with internal/external
+- ID.GV-3: Legal and regulatory requirements understood
+- ID.GV-4: Governance and risk processes address cybersecurity
+
+#### ID.RA - Risk Assessment
+- ID.RA-1: Asset vulnerabilities identified
+- ID.RA-2: Threat and vulnerability information from sharing forums
+- ID.RA-3: Internal and external threats identified
+- ID.RA-4: Business impacts and likelihoods identified
+- ID.RA-5: Threats, vulnerabilities, impacts used to determine risk
+- ID.RA-6: Risk responses identified and prioritized
+
+### PROTECT (PR)
+Developing and implementing appropriate safeguards.
+
+#### PR.AC - Access Control
+- PR.AC-1: Identities and credentials managed
+- PR.AC-2: Physical access managed and protected
+- PR.AC-3: Remote access managed
+- PR.AC-4: Access permissions managed with least privilege
+- PR.AC-5: Network integrity protected
+
+#### PR.AT - Awareness and Training
+- PR.AT-1: Users informed and trained
+- PR.AT-2: Privileged users understand responsibilities
+- PR.AT-3: Third parties understand responsibilities
+- PR.AT-4: Senior executives understand responsibilities
+- PR.AT-5: Security personnel have adequate knowledge
+
+#### PR.DS - Data Security
+- PR.DS-1: Data-at-rest protected
+- PR.DS-2: Data-in-transit protected
+- PR.DS-3: Assets formally managed through lifecycle
+- PR.DS-4: Adequate capacity maintained
+- PR.DS-5: Protections against data leaks implemented
+
+#### PR.IP - Information Protection
+- PR.IP-1: Security baseline configuration maintained
+- PR.IP-2: System development life cycle implemented
+- PR.IP-3: Configuration change control processes
+- PR.IP-4: Backups conducted and tested
+- PR.IP-9: Response and recovery plans in place
+- PR.IP-12: Vulnerability management plan developed
+
+### DETECT (DE)
+Developing and implementing activities to identify cybersecurity events.
+
+#### DE.AE - Anomalies and Events
+- DE.AE-1: Network baseline and data flows established
+- DE.AE-2: Detected events analyzed
+- DE.AE-3: Event data aggregated and correlated
+- DE.AE-4: Impact of events determined
+- DE.AE-5: Incident alert thresholds established
+
+#### DE.CM - Continuous Monitoring
+- DE.CM-1: Network monitored for cybersecurity events
+- DE.CM-2: Physical environment monitored
+- DE.CM-3: Personnel activity monitored
+- DE.CM-4: Malicious code detection
+- DE.CM-5: Unauthorized mobile code detection
+- DE.CM-6: External service provider activity monitored
+- DE.CM-7: Unauthorized access monitoring
+- DE.CM-8: Vulnerability scans performed
+
+### RESPOND (RS)
+Developing and implementing appropriate activities.
+
+#### RS.RP - Response Planning
+- RS.RP-1: Response plan executed during or after an incident
+
+#### RS.CO - Communications
+- RS.CO-1: Personnel know their roles
+- RS.CO-2: Events reported per established criteria
+- RS.CO-3: Information shared per response plans
+- RS.CO-4: Coordination with stakeholders
+- RS.CO-5: Voluntary information sharing
+
+#### RS.AN - Analysis
+- RS.AN-1: Notifications investigated
+- RS.AN-2: Impact of incident understood
+- RS.AN-3: Forensics performed
+- RS.AN-4: Incidents categorized per response plans
+
+### RECOVER (RC)
+Developing and implementing appropriate activities.
+
+#### RC.RP - Recovery Planning
+- RC.RP-1: Recovery plan executed during or after incident
+
+#### RC.IM - Improvements
+- RC.IM-1: Recovery plans incorporate lessons learned
+- RC.IM-2: Recovery strategies updated
+
+#### RC.CO - Communications
+- RC.CO-1: Public relations managed
+- RC.CO-2: Reputation repaired
+- RC.CO-3: Recovery activities communicated

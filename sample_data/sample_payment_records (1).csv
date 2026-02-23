@@ -1,0 +1,9 @@
+Transaction_ID,Date,Cardholder_Name,Card_Number,Expiry,CVV,Amount,Merchant,Status
+TXN001,2024-01-15,John Smith,4532015112830366,12/25,123,150.00,ABC Electronics,Completed
+TXN002,2024-01-16,Mary Johnson,5425233430109903,06/24,456,89.99,XYZ Retail,Completed
+TXN003,2024-01-16,Robert Williams,4916338506082832,09/26,789,250.50,Online Store,Pending
+TXN004,2024-01-17,Jennifer Davis,5105105105105100,03/25,321,45.00,Gas Station,Completed
+TXN005,2024-01-18,Michael Brown,4111111111111111,11/24,654,175.25,Department Store,Failed
+TXN006,2024-01-19,Sarah Wilson,5500000000000004,08/26,987,320.00,Travel Agency,Completed
+TXN007,2024-01-20,David Taylor,4012888888881881,02/25,147,99.99,Software Inc,Completed
+TXN008,2024-01-21,Linda Martinez,5555555555554444,07/25,258,450.00,Luxury Goods,Pending

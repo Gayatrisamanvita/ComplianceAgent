@@ -1,0 +1,62 @@
+# HIPAA Key Regulations Summary
+
+## Protected Health Information (PHI)
+Protected Health Information includes any individually identifiable health information that is:
+- Created or received by a healthcare provider, health plan, employer, or healthcare clearinghouse
+- Relates to the past, present, or future physical or mental health condition of an individual
+- Relates to the provision of health care to an individual
+- Relates to past, present, or future payment for healthcare
+
+## 18 HIPAA Identifiers
+1. Names
+2. Geographic data smaller than state
+3. Dates (except year) related to an individual
+4. Phone numbers
+5. Fax numbers
+6. Email addresses
+7. Social Security numbers
+8. Medical record numbers
+9. Health plan beneficiary numbers
+10. Account numbers
+11. Certificate/license numbers
+12. Vehicle identifiers and serial numbers
+13. Device identifiers and serial numbers
+14. Web URLs
+15. IP addresses
+16. Biometric identifiers
+17. Full-face photographs
+18. Any other unique identifying number
+
+## Key Requirements
+
+### §164.502 - Uses and Disclosures of PHI
+- PHI may only be used or disclosed as permitted or required
+- Minimum necessary standard applies to most uses and disclosures
+- Authorization required for uses beyond treatment, payment, and operations
+
+### §164.514 - De-identification
+- Safe Harbor Method: Remove all 18 identifiers
+- Expert Determination: Statistical and scientific methods
+
+### §164.308 - Administrative Safeguards
+- Security management process
+- Assigned security responsibility
+- Workforce security
+- Information access management
+- Security awareness and training
+- Security incident procedures
+- Contingency plan
+- Evaluation
+
+### §164.312 - Technical Safeguards
+- Access control
+- Audit controls
+- Integrity
+- Person or entity authentication
+- Transmission security
+
+## Penalties for Non-Compliance
+- Tier 1: $100 - $50,000 per violation (Unknowing)
+- Tier 2: $1,000 - $50,000 per violation (Reasonable cause)
+- Tier 3: $10,000 - $50,000 per violation (Willful neglect - corrected)
+- Tier 4: $50,000+ per violation (Willful neglect - not corrected)

@@ -1,0 +1,31 @@
+{
+    "name": "compliance-audit-agent",
+    "version": "1.0.0",
+    "description": "MCP server for comprehensive compliance auditing across regulatory frameworks (HIPAA, GDPR, OSHA, Airworthiness, etc.)",
+    "author": "TCS",
+    "license": "Proprietary",
+    "mcpVersion": "2024-11-05",
+    "capabilities": {
+        "tools": true,
+        "resources": false,
+        "prompts": false
+    },
+    "tools": [
+        {
+            "name": "compliance_audit",
+            "description": "Perform a comprehensive compliance audit on documents, images, or text content. Supports HIPAA, GDPR, OSHA, PCI-DSS, AIRWORTHINESS, NIST, and ISO frameworks."
+        }
+    ],
+    "transport": {
+        "type": "stdio",
+        "command": "python",
+        "args": [
+            "mcp_server.py"
+        ]
+    },
+    "environment": {
+        "NVIDIA_API_KEY": "required",
+        "GEMINI_API_KEY": "optional",
+        "LLM_PROVIDER": "optional, default: nvidia"
+    }
+}

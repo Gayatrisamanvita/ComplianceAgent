@@ -1,0 +1,53 @@
+# OSHA Key Regulations Summary
+
+## General Duty Clause
+Section 5(a)(1): Each employer shall furnish to each employee employment and a place of employment which are free from recognized hazards that are causing or are likely to cause death or serious physical harm.
+
+## Key Standards
+
+### 29 CFR 1910.132 - Personal Protective Equipment
+- Employer must assess workplace for hazards
+- Select appropriate PPE
+- Provide PPE at no cost to employees
+- Train employees on proper use
+- Ensure PPE is properly maintained
+
+### 29 CFR 1910.134 - Respiratory Protection
+- Written respiratory protection program required
+- Medical evaluations for respirator users
+- Fit testing required
+- Training on proper use and limitations
+- Proper maintenance and storage
+
+### 29 CFR 1910.147 - Lockout/Tagout
+- Written energy control procedures
+- Employee training
+- Periodic inspections
+- Proper lockout/tagout devices
+- Verification of isolation
+
+### 29 CFR 1910.1200 - Hazard Communication
+- Written hazard communication program
+- Safety Data Sheets (SDS) for all hazardous chemicals
+- Proper container labeling
+- Employee training
+- List of hazardous chemicals
+
+### 29 CFR 1904 - Recordkeeping
+- OSHA Form 300 Log
+- OSHA Form 300A Summary
+- OSHA Form 301 Incident Report
+- 5-year retention requirement
+- Employee access to records
+
+## Reporting Requirements
+- Fatality: Within 8 hours
+- Hospitalization: Within 24 hours
+- Amputation: Within 24 hours
+- Loss of eye: Within 24 hours
+
+## Penalties
+- Serious violations: Up to $15,625 per violation
+- Willful violations: $15,625 - $156,259 per violation
+- Repeat violations: Up to $156,259 per violation
+- Failure to abate: Up to $15,625 per day

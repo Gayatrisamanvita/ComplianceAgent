@@ -1,0 +1,63 @@
+# GDPR Key Regulations Summary
+
+## Principles of Data Processing (Article 5)
+1. Lawfulness, fairness, and transparency
+2. Purpose limitation
+3. Data minimization
+4. Accuracy
+5. Storage limitation
+6. Integrity and confidentiality
+7. Accountability
+
+## Lawful Bases for Processing (Article 6)
+1. Consent - freely given, specific, informed, unambiguous
+2. Contract - necessary for contract performance
+3. Legal obligation - required by law
+4. Vital interests - protect someone's life
+5. Public task - official authority or public interest
+6. Legitimate interests - balanced against data subject rights
+
+## Special Category Data (Article 9)
+Prohibited unless specific conditions met:
+- Racial or ethnic origin
+- Political opinions
+- Religious or philosophical beliefs
+- Trade union membership
+- Genetic data
+- Biometric data
+- Health data
+- Sex life or sexual orientation
+
+## Data Subject Rights
+- Right to be informed (Articles 13-14)
+- Right of access (Article 15)
+- Right to rectification (Article 16)
+- Right to erasure (Article 17)
+- Right to restrict processing (Article 18)
+- Right to data portability (Article 20)
+- Right to object (Article 21)
+- Rights related to automated decision making (Article 22)
+
+## Consent Requirements (Article 7)
+- Must be freely given
+- Must be specific
+- Must be informed
+- Must be unambiguous
+- Must be demonstrable
+- Easy to withdraw
+
+## Data Protection by Design (Article 25)
+- Implement appropriate technical measures
+- Implement appropriate organizational measures
+- Data minimization by default
+- Privacy by design principles
+
+## International Transfers (Articles 44-49)
+Transfers to third countries require:
+- Adequacy decision
+- Appropriate safeguards (SCCs, BCRs)
+- Derogations for specific situations
+
+## Penalties
+- Lower tier: Up to €10 million or 2% of global turnover
+- Upper tier: Up to €20 million or 4% of global turnover

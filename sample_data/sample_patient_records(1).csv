@@ -1,0 +1,9 @@
+Patient_ID,Patient_Name,DOB,SSN,Email,Phone,Doctor_Name,Diagnosis,Treatment,Insurance_ID,Last_Visit
+P001,John Smith,1985-03-15,123-45-6789,john.smith@email.com,555-123-4567,Dr. Sarah Johnson,Type 2 Diabetes,Metformin 500mg,INS-12345,2024-01-15
+P002,Mary Williams,1972-08-22,234-56-7890,mary.w@email.com,555-234-5678,Dr. Michael Chen,Hypertension,Lisinopril 10mg,INS-23456,2024-02-20
+P003,Robert Brown,1990-11-30,345-67-8901,rbrown@email.com,555-345-6789,Dr. Sarah Johnson,Asthma,Albuterol inhaler,INS-34567,2024-01-28
+P004,Jennifer Davis,1968-05-18,456-78-9012,jdavis@email.com,555-456-7890,Dr. Lisa Park,Arthritis,Ibuprofen 400mg,INS-45678,2024-03-01
+P005,Michael Wilson,1995-09-25,567-89-0123,mwilson@email.com,555-567-8901,Dr. Michael Chen,Depression,Sertraline 50mg,INS-56789,2024-02-15
+P006,Sarah Anderson,1982-01-10,678-90-1234,sanderson@email.com,555-678-9012,Dr. Lisa Park,Migraine,Sumatriptan 100mg,INS-67890,2024-03-10
+P007,David Martinez,1975-07-04,789-01-2345,dmartinez@email.com,555-789-0123,Dr. Sarah Johnson,COPD,Tiotropium,INS-78901,2024-02-28
+P008,Linda Taylor,1988-12-20,890-12-3456,ltaylor@email.com,555-890-1234,Dr. Michael Chen,Anxiety,Alprazolam 0.5mg,INS-89012,2024-01-20

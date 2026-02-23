@@ -1,0 +1,89 @@
+# PCI-DSS Key Requirements Summary
+
+## Build and Maintain a Secure Network
+
+### Requirement 1: Network Security Controls
+- Install and maintain network security controls
+- Restrict inbound and outbound traffic
+- Define Cardholder Data Environment (CDE)
+- Document network architecture
+
+### Requirement 2: Secure Configurations
+- Change vendor default passwords
+- Remove unnecessary services
+- Implement configuration standards
+- Maintain system inventory
+
+## Protect Account Data
+
+### Requirement 3: Protect Stored Account Data
+- Keep cardholder data storage to minimum
+- Do not store sensitive authentication data after authorization
+- Mask PAN when displayed (first 6 and last 4 digits only)
+- Render PAN unreadable using strong cryptography
+
+#### Prohibited Storage After Authorization:
+- Full track data (magnetic stripe)
+- Card verification codes (CVV/CVC/CAV2/CID)
+- PIN/PIN blocks
+
+### Requirement 4: Encryption During Transmission
+- Use strong cryptography (TLS 1.2+)
+- Never send unprotected PAN via messaging
+- Document encryption protocols
+
+## Maintain a Vulnerability Management Program
+
+### Requirement 5: Anti-Malware
+- Deploy anti-malware on all systems
+- Keep anti-malware current
+- Perform periodic scans
+- Generate audit logs
+
+### Requirement 6: Secure Development
+- Address vulnerabilities in development
+- Follow secure coding guidelines
+- Test for common vulnerabilities
+- Deploy patches within 30 days (critical)
+
+## Implement Strong Access Control
+
+### Requirement 7: Restrict Access
+- Limit access on need-to-know basis
+- Deny access by default
+- Implement role-based access control
+
+### Requirement 8: Identify and Authenticate
+- Assign unique IDs to each user
+- Implement multi-factor authentication
+- Strong password policies
+- Session timeout after inactivity
+
+### Requirement 9: Physical Access
+- Restrict physical access to cardholder data
+- Identify and authorize visitors
+- Secure media storage and destruction
+
+## Monitor and Test Networks
+
+### Requirement 10: Logging and Monitoring
+- Log all access to network and cardholder data
+- Synchronize clocks
+- Secure audit trails
+- Review logs daily
+- Retain logs for one year
+
+### Requirement 11: Security Testing
+- Quarterly vulnerability scans
+- Annual penetration testing
+- Intrusion detection systems
+- File integrity monitoring
+
+## Maintain Security Policy
+
+### Requirement 12: Security Policies
+- Establish security policy
+- Conduct risk assessments
+- Employee security awareness training
+- Incident response plan
+- Service provider management

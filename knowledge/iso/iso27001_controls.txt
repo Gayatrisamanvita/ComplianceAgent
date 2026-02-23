@@ -1,0 +1,92 @@
+# ISO 27001 Key Controls Summary
+
+## A.5 Information Security Policies
+- A.5.1 Policies for information security
+- Management direction established
+- Regular review and updates
+
+## A.6 Organization of Information Security
+- A.6.1 Internal organization
+  - Roles and responsibilities
+  - Segregation of duties
+  - Contact with authorities
+- A.6.2 Mobile devices and teleworking
+
+## A.7 Human Resource Security
+- A.7.1 Prior to employment
+  - Background verification
+  - Terms and conditions
+- A.7.2 During employment
+  - Management responsibilities
+  - Security awareness training
+- A.7.3 Termination
+  - Termination responsibilities
+  - Return of assets
+
+## A.8 Asset Management
+- A.8.1 Responsibility for assets
+  - Asset inventory
+  - Asset ownership
+  - Acceptable use
+- A.8.2 Information classification
+- A.8.3 Media handling
+
+## A.9 Access Control
+- A.9.1 Business requirements
+  - Access control policy
+  - Network access
+- A.9.2 User access management
+  - Registration/de-registration
+  - Access provisioning
+  - Privilege management
+  - Review of access rights
+- A.9.3 User responsibilities
+- A.9.4 System and application access
+
+## A.10 Cryptography
+- A.10.1 Cryptographic controls
+  - Policy on use of cryptography
+  - Key management
+
+## A.11 Physical and Environmental Security
+- A.11.1 Secure areas
+- A.11.2 Equipment security
+
+## A.12 Operations Security
+- A.12.1 Operational procedures
+- A.12.2 Protection from malware
+- A.12.3 Backup
+- A.12.4 Logging and monitoring
+- A.12.5 Control of operational software
+- A.12.6 Technical vulnerability management
+- A.12.7 Audit considerations
+
+## A.13 Communications Security
+- A.13.1 Network security management
+- A.13.2 Information transfer
+
+## A.14 System Acquisition, Development and Maintenance
+- A.14.1 Security requirements
+- A.14.2 Security in development
+- A.14.3 Test data
+
+## A.15 Supplier Relationships
+- A.15.1 Supplier security policy
+- A.15.2 Supplier service delivery management
+
+## A.16 Incident Management
+- A.16.1 Management of incidents
+  - Responsibilities and procedures
+  - Reporting events
+  - Assessment and decision
+  - Response to incidents
+  - Learning from incidents
+  - Collection of evidence
+
+## A.17 Business Continuity
+- A.17.1 Information security continuity
+- A.17.2 Redundancies
+
+## A.18 Compliance
+- A.18.1 Legal and contractual requirements
+- A.18.2 Information security reviews

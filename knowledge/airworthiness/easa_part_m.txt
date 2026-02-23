@@ -1,0 +1,147 @@
+# EASA Part-M - Continuing Airworthiness Requirements
+
+## Overview
+EASA Part-M establishes requirements to ensure that airworthiness of an aircraft is maintained. It applies to all aircraft registered in EASA member states.
+
+---
+
+## M.A. Subpart B - Accountability
+
+### M.A.201 - Responsibilities
+The owner is responsible for:
+1. The continuing airworthiness of an aircraft
+2. Ensuring no flight takes place unless the aircraft is maintained and released to service
+3. Ensuring compliance with applicable Airworthiness Directives
+4. Ensuring defects are recorded and rectified
+
+### M.A.202 - Occurrence Reporting
+Mandatory reporting of:
+- Structural failure or engine failure
+- Fire or smoke during flight
+- Any situation requiring emergency procedures
+- Significant deterioration or irregularity
+
+---
+
+## M.A. Subpart C - Continuing Airworthiness
+
+### M.A.301 - Continuing Airworthiness Tasks
+1. Accomplishment of inspections
+2. Accomplishment of Airworthiness Directives
+3. Embodiment of modifications and repairs
+4. Maintenance scheduled in accordance with Aircraft Maintenance Programme
+
+### M.A.302 - Aircraft Maintenance Programme (AMP)
+Must include:
+- Maintenance tasks and intervals
+- Reliability programme (if applicable)
+- Life-limited component controls
+- Inspection standards
+
+---
+
+## M.A. Subpart D - Maintenance Standards
+
+### M.A.401 - Maintenance Data
+Maintenance performed using only applicable current maintenance data:
+- Type Certificate Holder's data
+- Supplemental data from Design Organisation
+- Engineering orders from approved organisations
+
+### M.A.402 - Performance of Maintenance
+Only the following may perform maintenance:
+- Part-145 approved maintenance organisations
+- Part-M Subpart F approved organisations (limited scope)
+- Certifying staff (for ELA and private aircraft)
+
+### M.A.403 - Aircraft Defects
+Before flight, aircraft must be free from defects. Any defect:
+- Must be recorded
+- Must be assessed for airworthiness impact
+- May be deferred per approved MEL
+
+---
+
+## M.A. Subpart E - Components
+
+### M.A.501 - Installation
+Components may only be installed if:
+- In satisfactory condition
+- Appropriately released (EASA Form 1)
+- Marked in accordance with Part 21
+
+### M.A.502 - Component Maintenance
+Components must be maintained by:
+- Part-145 approved organisations, or
+- Part-M Subpart F approved organisations
+
+---
+
+## M.A. Subpart F - Maintenance Organisation
+
+### M.A.601 - Scope
+Part-M Subpart F approval permits:
+- Maintenance on aircraft and components
+- Limited to specific aircraft types
+- Usually for owner/operator's own aircraft
+
+### M.A.602 - Application
+Application requires:
+- Maintenance organisation exposition (MOE)
+- List of certifying staff
+- Facility details
+
+---
+
+## M.A. Subpart G - Continuing Airworthiness Management
+
+### M.A.701 - Scope
+CAMO (Continuing Airworthiness Management Organisation) manages:
+- Airworthiness review certificates
+- Aircraft maintenance programme
+- AD and modification status
+- Contracted maintenance
+
+### M.A.704 - Continuing Airworthiness Management Exposition (CAME)
+Must contain:
+- Statement by accountable manager
+- Descriptions of processes
+- Sample documents
+- Subcontractor list
+
+---
+
+## Common Violations
+
+1. **AMP Not Current**
+   - Maintenance programme not updated with latest revisions
+   - Task intervals not properly defined
+
+2. **Missing Airworthiness Review Certificate (ARC)**
+   - ARC expired or not issued
+   - ARC issued without proper review
+
+3. **Certificate of Release to Service (CRS) Issues**
+   - CRS not signed by authorized certifying staff
+   - CRS incomplete or unsigned
+
+4. **Component Documentation**
+   - Components installed without EASA Form 1
+   - Life-limited parts without tracking
+
+5. **AD Compliance**
+   - Applicable ADs not identified
+   - AD compliance not documented
+
+---
+
+## Checklist for Part-M Compliance
+
+- [ ] Aircraft Maintenance Programme approved and current
+- [ ] Maintenance performed by approved organisation
+- [ ] Certifying staff authorization verified
+- [ ] All ADs checked for applicability
+- [ ] Airworthiness Review Certificate valid
+- [ ] Defects recorded and addressed
+- [ ] Component releases (Form 1) on file
+- [ ] Technical log entries complete
